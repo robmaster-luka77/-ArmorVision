@@ -20,7 +20,7 @@ SmartRoboMaster - YOLO 模型实时检测测试脚本（回顾 + 跑通）
 import cv2
 from ultralytics import YOLO
 
-MODEL_PATH = "D:/SmartRoboMaster/models/best.pt"
+MODEL_PATH = "D:/SmartRoboMaster/deploy/models/best.pt"
 
 
 def main():
