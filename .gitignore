@@ -23,3 +23,6 @@ venv/
 CMakeCache.txt
 CMakeFiles/
 cmake_install.cmake
+
+# 本地归拢文件夹（模型已在 deploy/models 里，避免重复提交大文件）
+yolo模型全包/
